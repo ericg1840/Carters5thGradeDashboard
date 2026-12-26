@@ -21,10 +21,11 @@ data, rendering) lives in `index.html`.
 |---|---|
 | `index.html` | The entire app — HTML, CSS, and JS in one file |
 | `manifest.json` | Web app manifest for "Add to Home Screen" (Android/Chrome) |
+| `sw.js` | Service worker: offline support. Pages load network-first, so new deploys show up on the next load |
 | `icon-180.png` | Apple touch icon (iOS home screen) |
 | `icon-192.png` / `icon-512.png` | Manifest icons (Android/Chrome) |
 
-All four icon files are the same layered "C" mark (see **Favicon / app icon**
+All three icon files are the same layered "C" mark (see **Favicon / app icon**
 below) rendered at different sizes with a solid navy background — regenerate
 from the SVG source in that section if you ever need a different size.
 
@@ -204,7 +205,14 @@ date has passed get a "Not graded" tag.
 The page re-renders every minute and whenever it becomes visible again, so the
 date, day counter, and "Now" highlight stay correct if it's left open (e.g. as
 a home-screen app). If the date rolls over while viewing today, it moves to
-the new today.
+the new today. Weather refreshes every 30 minutes (every 2 after a failed
+request), and keeps the day's last good reading if a refresh fails.
+
+### Grades tab
+
+Grades typed into the Grades tab are separate from `GRADES` and stored only in
+that browser's `localStorage` (key `carter5thGrades_v1`), so clearing site data
+erases them and they don't sync between devices.
 
 ### What was deliberately left out
 
@@ -232,7 +240,7 @@ the new today.
   strip → 3 stat cards (Up Next / Next Day Off / School Year, each with an
   icon, badge, and the School Year card getting a progress bar) →
   two-column section — left column is the hero: Today's Schedule as a
-  vertical timeline (time on the left, connecting dots, current/up-next
+  vertical timeline (connecting dots, no clock times, current/up-next
   period highlighted using the two known bell-time blocks) followed by the
   compact mini-calendar and the Day Detail panel; right column holds Bus
   Info, Homeroom Teacher, Specials Legend, and What's Coming Up.
