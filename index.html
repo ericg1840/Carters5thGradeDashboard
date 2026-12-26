@@ -269,6 +269,7 @@ body{
 .gr-cell{text-align:center;font-family:var(--font-main);font-size:15px;color:rgba(246,241,228,0.45);}
 .gr-cell.filled{color:var(--cream);font-weight:600;}
 .gr-cell.posted{font-weight:800;color:var(--gold-300);}
+.gr-table td:not(:first-child){text-align:center;}
 .gr-table td.current-col{background:rgba(205,164,84,0.08);}
 .gr-cell.highlight{display:inline-block;min-width:38px;padding:4px 8px;background:linear-gradient(160deg,var(--gold-400),var(--gold-500));color:var(--navy-950);border-radius:8px;}
 .gr-cell.highlight.empty-hl{background:transparent;color:var(--gold-300);box-shadow:0 0 0 1px var(--line) inset;}
@@ -303,16 +304,16 @@ body{
 /* ---- grades view ---- */
 .grades-head{margin-bottom:16px;}
 .grades-title{margin:0 0 4px;font-family:var(--font-main);font-weight:700;font-size:clamp(24px,5vw,30px);color:var(--cream);}
-.grades-sub{font-size:15px;color:rgba(246,241,228,0.5);}
+.grades-sub{font-size:15px;color:rgba(246,241,228,0.62);}
 .grade-class-card{padding:18px 18px 16px;margin-bottom:14px;}
 .grade-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;}
 .grade-head-main{display:flex;align-items:center;gap:12px;min-width:0;}
 .grade-class-name{font-family:var(--font-main);font-size:19px;font-weight:700;color:var(--cream);}
-.grade-class-teacher{font-size:14px;color:rgba(246,241,228,0.5);margin-top:1px;}
+.grade-class-teacher{font-size:14px;color:rgba(246,241,228,0.62);margin-top:1px;}
 .grade-quarters{display:grid;grid-template-columns:repeat(4,1fr) auto;gap:8px;margin:14px 0 4px;}
 .grade-q{background:var(--navy-800);border:1px solid rgba(255,255,255,0.05);border-radius:9px;padding:9px 6px;text-align:center;}
 .grade-q.current{background:rgba(205,164,84,0.18);border-color:var(--line);}
-.grade-q .gq-label{font-family:var(--font-main);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(246,241,228,0.45);}
+.grade-q .gq-label{font-family:var(--font-main);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(246,241,228,0.62);}
 .grade-q .gq-val{font-family:var(--font-main);font-weight:800;font-size:18px;color:var(--cream);margin-top:3px;}
 .grade-q.overall{background:linear-gradient(160deg,var(--gold-400),var(--gold-500));}
 .grade-q.overall .gq-label,.grade-q.overall .gq-val{color:var(--navy-950);}
@@ -322,23 +323,23 @@ body{
 .ge-quarter{font-family:var(--font-main);font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--navy-700);color:var(--gold-300);flex-shrink:0;}
 .ge-main{flex:1;min-width:0;}
 .ge-name{font-size:14.5px;color:var(--cream);}
-.ge-date{font-size:12px;color:rgba(246,241,228,0.4);}
+.ge-date{font-size:12px;color:rgba(246,241,228,0.62);}
 .ge-score{font-family:var(--font-main);font-weight:800;font-size:17px;color:var(--gold-300);flex-shrink:0;white-space:nowrap;}
-.ge-del{background:none;border:none;color:rgba(246,241,228,0.35);cursor:pointer;font-size:16px;padding:2px 6px;line-height:1;flex-shrink:0;}
+.ge-del{background:none;border:none;color:rgba(246,241,228,0.62);cursor:pointer;font-size:16px;padding:2px 6px;line-height:1;flex-shrink:0;}
 .ge-del:hover{color:var(--rose);}
-.no-entries{font-size:13.5px;color:rgba(246,241,228,0.4);padding:8px 2px;font-style:italic;}
+.no-entries{font-size:13.5px;color:rgba(246,241,228,0.62);padding:8px 2px;font-style:italic;}
 .grade-add-form{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);}
-.grade-add-form input{font-family:var(--font-main);background:var(--navy-900);border:1px solid var(--line);color:var(--cream);border-radius:8px;padding:8px 10px;font-size:14px;}
+.grade-add-form input{font-family:var(--font-main);background:var(--navy-900);border:1px solid var(--line);color:var(--cream);border-radius:8px;padding:8px 10px;font-size:16px;} /* under 16px, iOS zooms the page on focus */
 .grade-add-form input[type=text]{flex:1;min-width:130px;}
 .grade-add-form input[type=number]{width:82px;}
 .quarter-picker{display:inline-flex;background:var(--navy-900);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px;}
-.qp-btn{font-family:var(--font-main);font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:7px;border:none;background:transparent;color:rgba(246,241,228,0.5);cursor:pointer;}
+.qp-btn{font-family:var(--font-main);font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:7px;border:none;background:transparent;color:rgba(246,241,228,0.62);cursor:pointer;}
 .qp-btn:hover{color:var(--cream);}
 .qp-btn.active{background:linear-gradient(160deg,var(--gold-400),var(--gold-500));color:var(--navy-950);}
 .qp-btn.active:hover{color:var(--navy-950);}
 .grade-add-btn{font-family:var(--font-main);font-weight:700;font-size:13.5px;padding:8px 16px;border-radius:8px;background:linear-gradient(160deg,var(--gold-400),var(--gold-500));color:var(--navy-950);border:none;cursor:pointer;}
 .grade-add-btn:hover{filter:brightness(1.05);}
-.gpa-note{font-size:13px;color:rgba(246,241,228,0.4);margin:2px 2px 16px;line-height:1.5;}
+.gpa-note{font-size:13px;color:rgba(246,241,228,0.62);margin:2px 2px 16px;line-height:1.5;}
 
 @media (max-width:600px){
   .grade-quarters{grid-template-columns:repeat(2,1fr);}
@@ -399,8 +400,8 @@ body{
 <div class="wrap">
 
   <div class="view-tabs" id="viewTabs">
-    <button class="view-tab active" data-view="dashboard">🏠 Dashboard</button>
-    <button class="view-tab" data-view="grades">📊 Grades</button>
+    <button class="view-tab active" data-view="dashboard" aria-pressed="true">🏠 Dashboard</button>
+    <button class="view-tab" data-view="grades" aria-pressed="false">📊 Grades</button>
   </div>
 
   <div id="viewDashboard">
@@ -458,7 +459,7 @@ body{
           </div>
         </div>
         <div class="cal-weekdays"><span>M</span><span>T</span><span>W</span><span>Th</span><span>F</span></div>
-        <div class="cal-grid" id="calGrid" role="grid" aria-labelledby="calMonthLabel"></div>
+        <div class="cal-grid" id="calGrid" role="group" aria-labelledby="calMonthLabel"></div>
         <div class="cal-legend">
           <div class="leg-item"><span class="leg-swatch" style="background:linear-gradient(160deg,var(--gold-400),var(--gold-500))"></span>Closed</div>
           <div class="leg-item"><span class="leg-swatch" style="background:var(--gold-dim-2)"></span>No school (students)</div>
@@ -672,12 +673,24 @@ const GRADES_AS_OF = new Date(2026,9,24); // date the grades above were copied f
 const pad = n => String(n).padStart(2,'0');
 const dateKey = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const addDays = (d,n) => new Date(d.getFullYear(), d.getMonth(), d.getDate()+n);
+const startOfToday = () => { const d = new Date(); d.setHours(0,0,0,0); return d; };
+const parseKey = key => { const [y,m,d] = key.split('-').map(Number); return new Date(y, m-1, d); };
+const escapeHTML = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const isWeekend = d => { const w=d.getDay(); return w===0||w===6; };
 const inSchoolYear = d => d.getTime()>=SCHOOL_YEAR_START.getTime() && d.getTime()<=SCHOOL_YEAR_END.getTime();
 const fmtLong = d => d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
 const fmtShort = d => d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
 const inDays = n => n===0 ? 'today' : n===1 ? 'tomorrow' : `in ${n} days`;
 const fmtTab = d => d.toLocaleDateString('en-US',{weekday:'short'}) + ' ' + (d.getMonth()+1) + '/' + d.getDate();
+
+// Re-rendering replaces the DOM, which would drop keyboard focus; put it back on the equivalent element.
+function keepFocus(container, render){
+  const a = document.activeElement;
+  const sel = !container.contains(a) ? null : a.id ? `#${a.id}` : a.dataset.date ? `[data-date="${a.dataset.date}"]` : null;
+  render();
+  const target = sel && container.querySelector(sel);
+  if(target) target.focus({preventScroll:true});
+}
 
 const nonSchoolMap = {}; NON_SCHOOL_DAYS.forEach(([d,type,label])=>{ nonSchoolMap[dateKey(d)]={type,label}; });
 const halfDayMap = {}; HALF_DAYS.forEach(([d,label])=>{ halfDayMap[dateKey(d)]=label; });
@@ -747,7 +760,7 @@ function describeDate(date){
 
 /* ============ TOP PILLS ============ */
 function renderTopPills(){
-  const today = new Date(); today.setHours(0,0,0,0);
+  const today = startOfToday();
   const info = describeDate(today);
   let dateText = `📅 ${fmtLong(today)}`;
   if(info.milestone) dateText += ` — ${info.milestone}`;
@@ -939,18 +952,17 @@ function timelineHTML(classes, highlight){
   }).join('') + `</div>`;
 }
 function renderScheduleCard(){
-  const today = new Date(); today.setHours(0,0,0,0);
+  const today = startOfToday();
   const isToday = dateKey(selectedDate) === dateKey(today);
 
   const el = document.getElementById('dayTabs');
-  el.innerHTML = quickTabs.map(d => {
+  keepFocus(el, () => { el.innerHTML = quickTabs.map(d => {
     const active = dateKey(d) === dateKey(selectedDate) ? ' active' : '';
     return `<button class="day-tab${active}" data-date="${dateKey(d)}">${fmtTab(d)}</button>`;
-  }).join('');
+  }).join(''); });
   el.querySelectorAll('.day-tab').forEach(btn => {
     btn.addEventListener('click', () => {
-      const [yy,mm,dd] = btn.dataset.date.split('-').map(Number);
-      selectDate(new Date(yy, mm-1, dd));
+      selectDate(parseKey(btn.dataset.date));
     });
   });
 
@@ -965,7 +977,7 @@ function renderScheduleCard(){
   if(info.status==='school'){
     let extra = '';
     if(info.milestone) extra += `<div class="status-line" style="margin-bottom:12px;">🎒 ${info.milestone}</div>`;
-    if(info.halfDay) extra += `<div class="status-line warn" style="margin-bottom:12px;">⚠️ ${info.halfDay} — early dismissal. The times below and the 4:05 PM bus drop-off won't apply; check with the school for dismissal time.</div>`;
+    if(info.halfDay) extra += `<div class="status-line warn" style="margin-bottom:12px;">⚠️ ${info.halfDay} — early dismissal. The ${BUS_INFO.pmTime} bus drop-off won't apply; check with the school for dismissal time.</div>`;
     if(info.quarterEnd) extra += `<div class="status-line" style="margin-bottom:12px;">${info.quarterEnd}</div>`;
     document.getElementById('scheduleBody').innerHTML = extra + timelineHTML(info.classes, currentPeriodIndex(info.classes, isToday, info.halfDay));
   } else {
@@ -985,7 +997,7 @@ function mondayOf(d){
   const diff = day===0 ? -6 : 1-day;
   return addDays(d, diff);
 }
-function exportWeekPDF(){
+function renderPrintView(){
   const mon = mondayOf(selectedDate);
   const days = [0,1,2,3,4].map(i => addDays(mon,i));
   const rangeLabel = `${fmtShort(days[0])} – ${days[4].toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}`;
@@ -994,9 +1006,10 @@ function exportWeekPDF(){
     const info = describeDate(d);
     const label = d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
     if(info.status==='school'){
-      const rows = info.classes.map(p => `<div class="pw-period"><b>${p.subject}</b><div>${p.teacher} · ${p.room}</div>${p.time ? `<div class="t">${p.time}</div>` : ''}</div>`).join('');
+      const rows = info.classes.map(p => `<div class="pw-period"><b>${p.subject}</b><div>${p.teacher} · ${p.room}</div>${p.time && !info.halfDay ? `<div class="t">${p.time}</div>` : ''}</div>`).join('');
       return `<div class="pw-day">
         <div class="pw-daylabel">${label}<span class="rot">Day ${info.num} · Rotation ${info.rot}</span></div>
+        ${info.halfDay ? `<div class="pw-period"><b>⚠️ ${info.halfDay}</b>Early dismissal — regular times and the ${BUS_INFO.pmTime} drop-off won't apply.</div>` : ''}
         ${rows}
       </div>`;
     }
@@ -1020,9 +1033,10 @@ function exportWeekPDF(){
       Bus ${BUS_INFO.number} (${BUS_INFO.route}) — AM pickup ${BUS_INFO.amTime}, PM drop-off ${BUS_INFO.pmTime} at ${BUS_INFO.stop}, on school days.<br>
       Homeroom teacher: ${TEACHER_INFO.name} — ${TEACHER_INFO.email} · ${TEACHER_INFO.phone} x${TEACHER_INFO.ext}
     </div>`;
-  window.print();
 }
-document.getElementById('printWeekBtn').addEventListener('click', exportWeekPDF);
+// beforeprint covers the browser's own Print command as well as the Export button
+window.addEventListener('beforeprint', renderPrintView);
+document.getElementById('printWeekBtn').addEventListener('click', () => { renderPrintView(); window.print(); });
 
 /* ============ ADD TO CALENDAR (.ics EXPORT) ============ */
 function icsDate(d){ return `${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}`; }
@@ -1109,8 +1123,7 @@ function renderTeacherCard(){
 
 /* ============ GRADES CARD ============ */
 function currentQuarter(d){
-  for(let i=0;i<QUARTER_ENDS.length;i++) if(d.getTime() <= QUARTER_ENDS[i][0].getTime()) return 'Q'+(i+1);
-  return 'Q4';
+  return 'Q'+currentQuarterNum(d);
 }
 function parseDue(due){
   const m = /^(\d{2})\/(\d{2})\/(\d{4})/.exec(due);
@@ -1171,7 +1184,7 @@ function renderGradesCard(today){
   }).join('');
   const table = document.getElementById('gradesTable');
   const openIds = [...table.querySelectorAll('.gr-row.open')].map(r => r.id);
-  table.innerHTML = head + rows;
+  keepFocus(table, () => { table.innerHTML = head + rows; });
   openIds.forEach(toggleGradesRow);
   table.querySelectorAll('.gr-row.has-assignments').forEach(row => {
     row.addEventListener('click', () => toggleGradesRow(row.id));
@@ -1265,7 +1278,13 @@ const WEATHER_CODES = {
   85:{icon:'🌨️',label:'Snow Showers'}, 86:{icon:'🌨️',label:'Snow Showers'},
   95:{icon:'⛈️',label:'Thunderstorm'}, 96:{icon:'⛈️',label:'Thunderstorm'}, 99:{icon:'⛈️',label:'Thunderstorm'},
 };
+const WEATHER_REFRESH_MS = 30*60*1000, WEATHER_RETRY_MS = 2*60*1000;
+let nextWeatherAt = 0, weatherDay = null; // weatherDay: date key of the reading on screen
+function refreshWeatherIfDue(){
+  if(Date.now() >= nextWeatherAt) loadWeather();
+}
 async function loadWeather(){
+  nextWeatherAt = Date.now() + WEATHER_RETRY_MS; // pushed out further on success
   const el = document.getElementById('weatherStrip');
   try{
     const url = `https://api.open-meteo.com/v1/forecast?latitude=${WEATHER_LAT}&longitude=${WEATHER_LON}&current=temperature_2m,weather_code&hourly=temperature_2m,precipitation_probability&daily=temperature_2m_max,temperature_2m_min&temperature_unit=fahrenheit&timezone=America%2FNew_York&forecast_days=1`;
@@ -1283,13 +1302,16 @@ async function loadWeather(){
       const rain = data.hourly.precipitation_probability ? data.hourly.precipitation_probability[i] : null;
       return {temp: Math.round(data.hourly.temperature_2m[i]), rain};
     };
+    const t = startOfToday();
     busWeather = {am: hourAt(8), pm: hourAt(16)};
-    const t = new Date(); t.setHours(0,0,0,0);
+    weatherDay = dateKey(t);
+    nextWeatherAt = Date.now() + WEATHER_REFRESH_MS;
     renderBusCard(t);
     el.classList.remove('loading');
     el.innerHTML = `<span class="w-icon">${info.icon}</span><span class="w-temp">${temp}°F</span><span class="w-desc">${info.label}</span><span class="w-sep">·</span><span class="w-hilo">H:${hi}° L:${lo}°</span><span class="w-sep">·</span><span class="w-place">Royersford, PA</span>`;
     updateBriefingWeather(`${info.icon} ${temp}°F`);
   }catch(e){
+    if(weatherDay === dateKey(startOfToday())) return; // keep today's last good reading
     el.classList.remove('loading');
     el.innerHTML = `<span class="w-desc" style="opacity:.5">Weather unavailable</span>`;
     updateBriefingWeather('🌡️ Weather unavailable');
@@ -1302,14 +1324,13 @@ const MONTHS = [
   {y:2027,m:0},{y:2027,m:1},{y:2027,m:2},{y:2027,m:3},{y:2027,m:4},{y:2027,m:5}
 ];
 const MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-let currentMonthIndex = 0;
+function monthIndexFor(d){
+  const idx = MONTHS.findIndex(mm => mm.y===d.getFullYear() && mm.m===d.getMonth());
+  if(idx !== -1) return idx;
+  return d.getTime() < SCHOOL_YEAR_START.getTime() ? 0 : MONTHS.length-1;
+}
+let currentMonthIndex = 0; // set by selectDate()
 let selectedDate = null;
-(function initMonthIndex(){
-  const today = new Date(); today.setHours(0,0,0,0);
-  let idx = MONTHS.findIndex(mm => mm.y===today.getFullYear() && mm.m===today.getMonth());
-  if(idx===-1) idx = today.getTime() < SCHOOL_YEAR_START.getTime() ? 0 : MONTHS.length-1;
-  currentMonthIndex = idx;
-})();
 function buildMonthGrid(year, month){
   const daysInMonth = new Date(year, month+1, 0).getDate();
   const weeks = []; let week = [null,null,null,null,null]; let any = false;
@@ -1335,11 +1356,11 @@ function renderCalendar(){
   const {y,m} = MONTHS[currentMonthIndex];
   document.getElementById('calMonthLabel').textContent = `${MONTH_NAMES[m]} ${y}`;
   const weeks = buildMonthGrid(y,m);
-  const today = new Date(); today.setHours(0,0,0,0);
+  const today = startOfToday();
   const todayKey = dateKey(today);
   const selKey = selectedDate ? dateKey(selectedDate) : null;
   const grid = document.getElementById('calGrid');
-  grid.innerHTML = weeks.map(week => `
+  keepFocus(grid, () => { grid.innerHTML = weeks.map(week => `
     <div class="cal-week">
       ${week.map(d => {
         if(!d) return `<div class="cal-cell empty"></div>`;
@@ -1355,11 +1376,10 @@ function renderCalendar(){
         </button>`;
       }).join('')}
     </div>
-  `).join('');
+  `).join(''); });
   grid.querySelectorAll('.cal-cell[data-date]').forEach(cell => {
     cell.addEventListener('click', () => {
-      const [yy,mm,dd] = cell.dataset.date.split('-').map(Number);
-      selectDate(new Date(yy, mm-1, dd));
+      selectDate(parseKey(cell.dataset.date));
       // on narrow screens the schedule card is above the calendar; bring it into view
       const card = document.querySelector('.schedule-card');
       if(card.getBoundingClientRect().top < 0) card.scrollIntoView({behavior:'smooth', block:'start'});
@@ -1368,24 +1388,21 @@ function renderCalendar(){
 }
 function selectDate(d){
   selectedDate = d;
+  currentMonthIndex = monthIndexFor(d);
   renderCalendar();
   renderScheduleCard();
 }
 document.getElementById('prevBtn').addEventListener('click', () => { currentMonthIndex = Math.max(0, currentMonthIndex-1); renderCalendar(); });
 document.getElementById('nextBtn').addEventListener('click', () => { currentMonthIndex = Math.min(MONTHS.length-1, currentMonthIndex+1); renderCalendar(); });
 document.getElementById('todayBtn').addEventListener('click', () => {
-  const today = new Date(); today.setHours(0,0,0,0);
-  let idx = MONTHS.findIndex(mm => mm.y===today.getFullYear() && mm.m===today.getMonth());
-  if(idx===-1) idx = today.getTime() < SCHOOL_YEAR_START.getTime() ? 0 : MONTHS.length-1;
-  currentMonthIndex = idx;
-  selectDate(today);
+  selectDate(startOfToday());
 });
 
 /* ============ VIEW TABS ============ */
 document.getElementById('viewTabs').addEventListener('click', (e) => {
   const btn = e.target.closest('.view-tab');
   if(!btn) return;
-  document.querySelectorAll('.view-tab').forEach(b => b.classList.toggle('active', b===btn));
+  document.querySelectorAll('.view-tab').forEach(b => { b.classList.toggle('active', b===btn); b.setAttribute('aria-pressed', b===btn); });
   const isGrades = btn.dataset.view === 'grades';
   document.getElementById('viewDashboard').style.display = isGrades ? 'none' : '';
   document.getElementById('viewGrades').style.display = isGrades ? '' : 'none';
@@ -1508,11 +1525,11 @@ function renderGradeClasses(today){
       <div class="grade-entry-row">
         <span class="ge-quarter">${e.quarter}</span>
         <div class="ge-main">
-          <div class="ge-name">${e.name || 'Grade'}</div>
+          <div class="ge-name">${escapeHTML(e.name || 'Grade')}</div>
           ${e.date ? `<div class="ge-date">${e.date}</div>` : ''}
         </div>
         <div class="ge-score">${e.score}</div>
-        <button class="ge-del" data-kind="${c.kind}" data-id="${e.id}" title="Delete">✕</button>
+        <button class="ge-del" data-kind="${c.kind}" data-id="${e.id}" title="Delete" aria-label="Delete ${escapeHTML(e.name || 'Grade')}">✕</button>
       </div>`).join('') : `<div class="no-entries">No grades logged yet.</div>`;
 
     return `<div class="card grade-class-card">
@@ -1533,10 +1550,10 @@ function renderGradeClasses(today){
       <form class="grade-add-form" data-kind="${c.kind}">
         <input type="hidden" name="quarter" value="${QUARTERS[q-1]}">
         <div class="quarter-picker" role="group" aria-label="Marking period">
-          ${QUARTERS.map((qq,i)=>`<button type="button" class="qp-btn${(i+1)===q?' active':''}" data-q="${qq}">${qq}</button>`).join('')}
+          ${QUARTERS.map((qq,i)=>`<button type="button" class="qp-btn${(i+1)===q?' active':''}" data-q="${qq}" aria-pressed="${(i+1)===q}">${qq}</button>`).join('')}
         </div>
-        <input type="text" name="name" placeholder="Assignment (optional)" maxlength="60">
-        <input type="number" name="score" placeholder="Score" min="0" max="100" step="0.1" required>
+        <input type="text" name="name" placeholder="Assignment (optional)" aria-label="${c.name} assignment name" maxlength="60">
+        <input type="number" name="score" placeholder="Score" aria-label="${c.name} score" min="0" max="100" step="0.1" required>
         <button type="submit" class="grade-add-btn">Add Grade</button>
       </form>
     </div>`;
@@ -1545,16 +1562,19 @@ function renderGradeClasses(today){
   el.querySelectorAll('.ge-del').forEach(btn => {
     btn.addEventListener('click', () => {
       const {kind, id} = btn.dataset;
+      const entry = gradesData[kind].find(e => e.id === id);
+      if(!entry || !confirm(`Delete "${entry.name || 'Grade'}" (${entry.score})?`)) return;
       gradesData[kind] = gradesData[kind].filter(e => e.id !== id);
       saveGradesData(gradesData);
-      renderGpaStats(new Date());
-      renderGradeClasses(new Date());
+      const today = startOfToday();
+      renderGpaStats(today);
+      renderGradeClasses(today);
     });
   });
   el.querySelectorAll('.qp-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const form = btn.closest('.grade-add-form');
-      form.querySelectorAll('.qp-btn').forEach(b => b.classList.toggle('active', b===btn));
+      form.querySelectorAll('.qp-btn').forEach(b => { b.classList.toggle('active', b===btn); b.setAttribute('aria-pressed', b===btn); });
       form.quarter.value = btn.dataset.q;
     });
   });
@@ -1566,7 +1586,7 @@ function renderGradeClasses(today){
       const name = form.name.value.trim();
       const score = parseFloat(form.score.value);
       if(isNaN(score)) return;
-      const todayNow = new Date(); todayNow.setHours(0,0,0,0);
+      const todayNow = startOfToday();
       gradesData[kind].push({id:'g'+Date.now()+Math.random().toString(36).slice(2,7), quarter, name, score, date:dateKey(todayNow)});
       saveGradesData(gradesData);
       renderGpaStats(todayNow);
@@ -1598,21 +1618,20 @@ function renderAll(){
     const wasOnToday = !selectedDate || dateKey(selectedDate) === lastTodayKey;
     lastTodayKey = todayKey;
     initQuickTabs(today);
-    loadWeather();
+    busWeather = null; // yesterday's forecast
+    nextWeatherAt = 0;
+    renderBusCard(today);
+    initGrades(today); // the current quarter may have changed
     if(wasOnToday){
-      let idx = MONTHS.findIndex(mm => mm.y===today.getFullYear() && mm.m===today.getMonth());
-      if(idx===-1) idx = today.getTime() < SCHOOL_YEAR_START.getTime() ? 0 : MONTHS.length-1;
-      currentMonthIndex = idx;
       selectDate(today);
-      return;
     }
   }
+  refreshWeatherIfDue();
   renderCalendar();
   renderScheduleCard(); // keeps the "Now" highlight current
 }
 renderTeacherCard();
 renderAll();
-initGrades(new Date());
 setInterval(renderAll, 60*1000);
 document.addEventListener('visibilitychange', () => { if(!document.hidden) renderAll(); });
 
