@@ -12,11 +12,8 @@ data, rendering) lives in `index.html`.
 - Deploys have been pushed manually (base64 file upload) up to now, always to
   the same project name / `target: production`, which is why the URL has
   stayed stable across every redeploy.
-- **Not yet confirmed live:** the last push (adding `manifest.json` and the
-  three `icon-*.png` files for "Add to Home Screen" support) hit a tool error
-  and may not have fully landed. Verify `/manifest.json` and `/icon-192.png`
-  actually resolve on the live URL before assuming the home-screen icon
-  works — if they 404, just redeploy this folder as-is.
+- The `icon-*.png` files for "Add to Home Screen" are now committed to the
+  repo; after deploying, confirm `/icon-192.png` resolves on the live URL.
 
 ## Files in this folder
 
@@ -24,10 +21,11 @@ data, rendering) lives in `index.html`.
 |---|---|
 | `index.html` | The entire app — HTML, CSS, and JS in one file |
 | `manifest.json` | Web app manifest for "Add to Home Screen" (Android/Chrome) |
+| `sw.js` | Service worker: offline support. Pages load network-first, so new deploys show up on the next load |
 | `icon-180.png` | Apple touch icon (iOS home screen) |
 | `icon-192.png` / `icon-512.png` | Manifest icons (Android/Chrome) |
 
-All four icon files are the same layered "C" mark (see **Favicon / app icon**
+All three icon files are the same layered "C" mark (see **Favicon / app icon**
 below) rendered at different sizes with a solid navy background — regenerate
 from the SVG source in that section if you ever need a different size.
 
@@ -194,6 +192,28 @@ building) via **Open-Meteo** (`api.open-meteo.com`), a free API that needs no
 key and works fine called directly from client-side JS. Imperial units,
 `America/New_York` timezone.
 
+### Grades
+
+`GRADES` in the JS is copied by hand from Skyward. When updating it, also bump
+`GRADES_AS_OF` — it's shown above the table. The highlighted "current
+quarter" column is computed from `QUARTER_ENDS`, and columns that are empty
+for every class are hidden automatically. Assignments with no grade whose due
+date has passed get a "Not graded" tag.
+
+### Auto-refresh
+
+The page re-renders every minute and whenever it becomes visible again, so the
+date, day counter, and "Now" highlight stay correct if it's left open (e.g. as
+a home-screen app). If the date rolls over while viewing today, it moves to
+the new today. Weather refreshes every 30 minutes (every 2 after a failed
+request), and keeps the day's last good reading if a refresh fails.
+
+### Grades tab
+
+Grades typed into the Grades tab are separate from `GRADES` and stored only in
+that browser's `localStorage` (key `carter5thGrades_v1`), so clearing site data
+erases them and they don't sync between devices.
+
 ### What was deliberately left out
 
 - **No 5th-grade-specific events** (open house, assemblies, field trips) are
@@ -220,7 +240,7 @@ key and works fine called directly from client-side JS. Imperial units,
   strip → 3 stat cards (Up Next / Next Day Off / School Year, each with an
   icon, badge, and the School Year card getting a progress bar) →
   two-column section — left column is the hero: Today's Schedule as a
-  vertical timeline (time on the left, connecting dots, current/up-next
+  vertical timeline (connecting dots, no clock times, current/up-next
   period highlighted using the two known bell-time blocks) followed by the
   compact mini-calendar and the Day Detail panel; right column holds Bus
   Info, Homeroom Teacher, Specials Legend, and What's Coming Up.
